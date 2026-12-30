@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="face" x1="150" y1="110" x2="330" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#C7D2FE" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- incoming beam -->
+  <path d="M60 292 L196 262" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <!-- spectrum -->
+  <path d="M300 250 L462 196 L462 226 Z" fill="#F43F5E"/>
+  <path d="M300 252 L462 226 L462 256 Z" fill="#F59E0B"/>
+  <path d="M300 254 L462 256 L462 286 Z" fill="#22C55E"/>
+  <path d="M300 256 L462 286 L462 316 Z" fill="#06B6D4"/>
+  <path d="M300 258 L462 316 L462 346 Z" fill="#8B5CF6"/>
+  <!-- prism -->
+  <path d="M256 104 L370 382 L142 382 Z" fill="url(#face)"/>
+  <path d="M256 104 L256 382 L142 382 Z" fill="#FFFFFF" fill-opacity="0.35"/>
+  <path d="M256 104 L370 382 L142 382 Z" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+</svg>

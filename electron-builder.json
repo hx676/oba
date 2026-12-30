@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.prism.livetool",
+  "productName": "棱镜",
+  "asar": true,
+  "publish": [
+    {
+      "provider": "generic",
+      "url": "https://example.com/prism-update/"
+    }
+  ],
+  "directories": {
+    "output": "release/${version}"
+  },
+  "electronLanguages": [
+    "zh-CN",
+    "en-US"
+  ],
+  "files": [
+    "dist-electron",
+    "dist"
+  ],
+  "mac": {
+    "artifactName": "Prism_${version}_macos_${arch}.${ext}",
+    "target": [
+      {
+        "target": "dmg",
+        "arch": [
+          "x64",
+          "arm64"
+        ]
+      }
+    ],
+    "icon": "public/favicon.png"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "public/favicon.ico",
+    "artifactName": "Prism_${version}_windows_${arch}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "deleteAppDataOnUninstall": false,
+    "differentialPackage": true
+  }
+}
